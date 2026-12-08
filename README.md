@@ -1,16 +1,40 @@
-## Hi there 👋
 
-<!--
-**bobbalasusmi-ops/bobbalasusmi-ops** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<h1 align="center">Hi 👋, I'm Susmitha</h1>
 
-Here are some ideas to get you started:
+<h3 align="center">MCA Graduate | Aspiring Software Developer</h3>
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+<p align="center">
+  Passionate about learning new technologies, building projects, and improving technical skills.
+</p>
+
+### 👩‍💻 About Me
+- 🎓 MCA Graduate
+- 📍 Nellore, Andhra Pradesh
+- 💻 Interested in Software Development
+- 🌱 Currently learning Python, HTML, CSS and JavaScript
+- 🎯 Looking for an opportunity in the IT industry
+
+### 🛠️ Technical Skills
+- Python
+- HTML
+- CSS
+- JavaScript
+- SQL
+- Git & GitHub
+
+### 🚀 Projects
+- **CivicFix** – Local Infrastructure Complaint Management Platform.
+- **Personal Portfolio** – Personal website showcasing skills and projects.
+- **Calculator UI** – Calculator interface using HTML and CSS.
+
+### 🔗 Connect With Me
+- GitHub: https://github.com/bobbalasusmi-ops
+- LinkedIn: Add your LinkedIn link
+- Portfolio: Add your portfolio link
+
+### 🌟 Interests
+- Learning new technologies
+- Web Development
+- Problem Solving
+
+<p align="center">Thank you for visiting my profile! 😊</p>
