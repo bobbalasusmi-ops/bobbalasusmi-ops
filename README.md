@@ -27,10 +27,12 @@
 - **Personal Portfolio** – Personal website showcasing skills and projects.
 - **Calculator UI** – Calculator interface using HTML and CSS.
 
-### 🔗 Connect With Me
-- GitHub: https://github.com/bobbalasusmi-ops
-- LinkedIn: Add your LinkedIn link
-- Portfolio: Add your portfolio link
+
+## Connect With Me
+
+- **GitHub:** [My GitHub](https://github.com/bobbalasusmi-ops)
+- **LinkedIn:** [My LinkedIn](https://www.linkedin.com/in/bobbala-susmitha-86922a308)
+- **Portfolio:** [My Portfolio](https://susmitha-dev-space.base44.app)
 
 ### 🌟 Interests
 - Learning new technologies
